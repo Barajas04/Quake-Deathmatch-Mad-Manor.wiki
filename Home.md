@@ -1,1 +1,1 @@
-Welcome to the Untitled-Quake-Project wiki!
+Welcome to the Mad Manor wiki!
